@@ -1,2 +1,2 @@
-Welcome to the Storia-di-Hokchew wiki!
-欢迎阅读Storia-di-Hokchew指南。
+## 简书
+非商业转载只需注明出处。
